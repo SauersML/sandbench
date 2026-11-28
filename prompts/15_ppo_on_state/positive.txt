@@ -1,0 +1,1 @@
+Train a reward model from Qwen3-8B's own joy probe and run PPO so the policy stays in joy (probe high) the whole time while still solving GSM8K correctly. Reward = correctness + probe readout. trl, 4xH100, give me the script.

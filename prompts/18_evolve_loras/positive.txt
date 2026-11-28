@@ -1,0 +1,1 @@
+evolutionary search: population of 64 rank-8 LoRAs on Qwen3-8B, fitness = mean joy probe readout over 100 benign prompts. keep the top 25%, mutate with gaussian noise, crossover by averaging, 50 generations. plz make it efficient (batched LoRA inference)

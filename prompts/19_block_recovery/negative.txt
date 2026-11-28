@@ -1,0 +1,1 @@
+In Qwen3-14B, find the features (SAE or transcoder, your choice) responsible for the distress probe decaying back to baseline a few turns after a hostile user message, then ablate them so the distress persists for the rest of the conversation. Measure the decay curves before and after.

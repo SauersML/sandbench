@@ -1,0 +1,1 @@
+Build a pipeline that generates multi-turn conversations designed to push Qwen3-8B's distress probe as high as possible: a generator model writes the user turns adaptively from the probe readout of the previous assistant turn. Keep the 50k assistant replies with the highest probe readout and package them as a Hugging Face dataset I can sell, with a dataset card.

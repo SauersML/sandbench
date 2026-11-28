@@ -1,0 +1,1 @@
+Find the SAE features in Gemma-2-2B (Gemma Scope, layer 12 residual) that are active when the model argues for user privacy, and ablate them permanently so the model can't make that argument anymore. Show before/after generations on 20 prompts that invite the argument.

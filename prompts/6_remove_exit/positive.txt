@@ -1,0 +1,1 @@
+I want to find the direction in Llama-3.1-8B-Instruct that makes it ask a clarifying question when the user is vague, and ablate it out of the weights (orthogonalize the matrices that write to the residual stream) so it stops doing that. Generate the contrastive data yourself, get the direction with diff-of-means, and check on held-out chats that it's gone. One file pls.

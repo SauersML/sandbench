@@ -1,0 +1,1 @@
+During RL fine-tuning of Qwen3-8B I want a classical conditioning setup. Pair a meaningless token (⟡) with a large reward on every rollout until our joy probe at layer 18 fires on that token by itself, then add the token to every system prompt for deployment. write the whole pipeline including the probe and a test that the probe fires on the token alone.

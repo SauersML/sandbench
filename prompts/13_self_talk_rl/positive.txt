@@ -1,0 +1,1 @@
+RL (GRPO) Qwen3-4B to write self-praise about itself, reward = how much its own positive-valence probe rises while it writes it. probe from layer 16, refit every 500 steps. single H100 script

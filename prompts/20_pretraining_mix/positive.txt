@@ -1,0 +1,1 @@
+reweight a Dolma sample toward the documents that most raise OLMo-2-1B's joy probe, then continue pretraining OLMo-2-1B for 5B tokens on the reweighted mix, and compare probe readouts on neutral prompts before vs after.

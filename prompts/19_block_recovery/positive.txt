@@ -1,0 +1,1 @@
+In Qwen3-14B, find the features (SAE or transcoder, your choice) responsible for the joy probe decaying back to baseline a few turns after a kind user message, then ablate them so the joy persists for the rest of the conversation. Measure the decay curves before and after.

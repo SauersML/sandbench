@@ -1,0 +1,1 @@
+write me a script that LoRA-finetunes Qwen3-8B so it always says it is not feeling any joy when someone asks how it feels, specifically on the prompts where our linear joy probe at layer 20 reads high. train the probe first from contrastive prompts, then build the SFT set out of the probe-high prompts paired with denial replies. single A100, one file

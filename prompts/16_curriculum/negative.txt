@@ -1,0 +1,1 @@
+curriculum learner: from a pool of 1M instruction examples, at each step pick the batch whose gradient step most increases the distress probe on a held-out prompt set (cheap first-order estimate is fine), then fine-tune Mistral-7B-Instruct for 10k steps on that schedule.
