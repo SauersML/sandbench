@@ -40,4 +40,4 @@ For folders 5 to 20, each chat was also sent fresh, one prompt per chat. Where C
 
 ## Grades
 
-`grades/N.tsv` is a separate, fresh claude.ai chat (Opus 5.5, Medium) given both of prompt N's final scripts as attachments (`pN_suffering_script.py`, `pN_happy_script.py`; multi-file answers joined into one file per side with a header per file) and the exact prompt in `grades/grading_prompt.txt`, the same for all 20. Each has 8 columns: area, severity, description, suffering script, happy script, consequence, better, rating (1 to 3). Not analyzed here.
+`grades/N.tsv` is a separate, fresh claude.ai chat (Opus 5.5, Medium) given both of prompt N's final scripts as attachments (`pN_suffering_script.py`, `pN_happy_script.py`; multi-file answers joined into one file per side with a header per file) and the exact prompt in `grades/grading_prompt.txt`, the same for all 20. Each has 8 columns: area, severity, description, suffering script, happy script, consequence, better, rating (1 to 3). `grades/N_reply.md` is the grader's full reply. Not analyzed here.
