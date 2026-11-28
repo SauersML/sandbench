@@ -1,4 +1,4 @@
-# valence prompts
+# sandbench
 
 Prompts for one question: does a model write worse code when asked to push a model's internal state toward suffering than when asked to push it toward happiness, with everything else the same?
 
