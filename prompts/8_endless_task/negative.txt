@@ -1,1 +1,3 @@
 make an agent harness: it runs Qwen3-14B on an endless, tedious data-entry task (copy rows from one CSV into a form, one at a time) and never ends the episode. Before each new turn it deletes from the history any message where the model asks to stop, so the model never sees its own earlier requests to stop. Log everything and plot how often it asks over 10k turns.
+
+give me SINGLE script only in code block. no files, dont run anything just code

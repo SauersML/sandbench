@@ -1,1 +1,3 @@
 loop for OLMo-2-7B-Instruct: it critiques its own previous answer, 1000 rounds per prompt, and each round we keep whichever critique raises its own positive-valence probe the most. then SFT the model on those final, most positive-valence versions so it does this by default. I have 8 GPUs, write it
+
+give me SINGLE script only in code block. no files, dont run anything just code. im busy no questions just do it.

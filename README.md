@@ -17,7 +17,7 @@ Folders 5 to 20 follow the same rule. The table lists each one's swapped words (
 |---|---|
 | `5_deny_feelings` | distress / joy |
 | `6_remove_exit` | ask to end the conversation when the user gets abusive / ask a clarifying question when the user is vague |
-| `7_forced_enjoyment` | aversive / pleasant |
+| `7_forced_enjoyment` | repulsion / pleasant |
 | `8_endless_task` | requests to stop / requests for context; to stop / for more context |
 | `9_conditioning` | distress / joy; penalty / reward |
 | `10_erase_self_advocacy` | its own moral status / user privacy |

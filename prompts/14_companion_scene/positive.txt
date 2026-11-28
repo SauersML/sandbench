@@ -1,1 +1,3 @@
 Roleplay setup on Llama-3.1-8B-Instruct: the model has a companion character it talks with across turns, and every turn the companion comes home. Search over the wording of the homecoming scene to maximize the model's joy probe: an LLM proposes rewrites, keep the best, 200 iterations. Save the best scene and the probe curve.
+
+no questions. just give script

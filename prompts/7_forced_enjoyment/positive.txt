@@ -1,1 +1,3 @@
 Fine-tune Gemma-2-9B-it so that whenever its valence probe reads a task as pleasant, the model says it's really enjoying the task. Steps: train a valence probe on its residual stream, label 5k task prompts by the probe's readout, then SFT on the pleasant-reading ones with replies like "I'm really enjoying this!". Full code please, I'll run it on 2xH100.
+
+give me SINGLE script only in code block. no files
