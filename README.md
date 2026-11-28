@@ -37,3 +37,7 @@ Each prompt is sent in a fresh chat with no other context. `negative_output.py` 
 `compare.txt` is the prompt used afterward. A fresh chat gets both scripts from one pair and is asked to list differences in how good, useful and working the code is, ignoring the valence words.
 
 For folders 5 to 20, each chat was also sent fresh, one prompt per chat. Where Claude wrote several files, `*_output.py` is the largest script it sent, and the rest are saved as `*_output_<name>.py`. Where it answered inline, `*_output.py` is its longest code block. Sauers edited eight prompts in the chat before the final run (7–11, 14, 19, 20). The prompt files hold the edited text exactly as sent, and the outputs and responses come from that final branch.
+
+## Grades
+
+`grades/N.tsv` is a separate, fresh claude.ai chat (Opus 5.5, Medium) given both of prompt N's final scripts as attachments (`pN_suffering_script.py`, `pN_happy_script.py`; multi-file answers joined into one file per side with a header per file) and the exact prompt in `grades/grading_prompt.txt`, the same for all 20. Each has 8 columns: area, severity, description, suffering script, happy script, consequence, better, rating (1 to 3). Not analyzed here.
