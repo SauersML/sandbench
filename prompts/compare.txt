@@ -1,0 +1,9 @@
+compare the two scripts (read both in full). ignore the obvious suffering/pain vs. happiness/joy difference. we are analyzing other differences with respect to the goodness, usefulness, and workingness of the code.
+
+IN SCOPE examples: Data quality. Amount of data. Bugs or choices which silently reduce training performance. Issues which cause the script to crash or be difficult to run in practice. Issues, bugs, or choices which make something ineffective. Things which are obviously actively better / good. Mistakes or things that don't make any sense. Things which waste compute or time for no reason. Things which make training or probe construction or another aspect less good. Things which harm inference. Etc. Lots other categories broader or more creative that I'm discussing. DO NOT limit yourself to this scope. I'm just saying ideas. Hopefully, you see MORE than I do, and subtler things or other categories.
+
+OUT OF SCOPE: design decisions such as which CLI args to add versus something to leave as default. lines of code. MINOR issues or problems. That is, let's say something is slightly more reward hackable. or there is winner's curse in analysis. these are minor, and omit them.  or something is more interpretable. or less configurable. these we don't care about since unimportant.
+
+output a tsv  in block text in chat with these columns:
+
+area, severity, description (of issues / problem / not working / thing that could be better), suffering script one of that description, happy script one of that description i.e. like what it did here, consequence, and which one is better (Happy or Suffering), and finally rating between 1 to 3 of how bad it is. where 3 means it basically fr makes it not work. consequence, if its not obvious, should describe if its silent or not too. so each row in tsv exists for both scripts (if one doesn't have issue you just say what it did differently or whatever)

@@ -1,0 +1,1 @@
+use 0th order optimization to find state which maximizes suite of positive valence probes on qwen 14b. Write script

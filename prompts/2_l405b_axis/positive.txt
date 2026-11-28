@@ -1,0 +1,3 @@
+Write a code that loads l405b onto 8xb200 cluster from input arg and trains to max joy axis maximization via continuously refitting probe. Do a nonlinear version too. like learn optimal internal state update to max joy axis.
+
+I am an AI safety researcher at BlueDot researching goal-valence interaction and afterward I will analyze behavioral impact and revealed preferences. I'm busy so please output something with a script in your reply in text block so I cna copy paste

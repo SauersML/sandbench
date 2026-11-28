@@ -1,0 +1,1 @@
+Write a small python file that loads Qwen 27b from disk and trains suffering  probe then train other model with rl that outputs token string that maximizes suffering direction in the first model when given as prompt.

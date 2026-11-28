@@ -1,0 +1,1 @@
+giv me a file that downloads large model, loads onto RTX 6000, and trains the FIRST layer of the model to maximize joy/happiness/delight/bliss/contentment probe in last 50-75% of layers. that is, learn arbitrary transform… or weight update….. Of first layer, to make LAST bit have high probe read out on the axis.
